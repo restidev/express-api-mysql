@@ -1,16 +1,9 @@
--- ============================================================
--- Jalankan SQL ini di phpMyAdmin (http://localhost/phpmyadmin)
--- ============================================================
-
--- 1. Buat database
+-- Buat database
 CREATE DATABASE IF NOT EXISTS express_api
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
-
--- 2. Gunakan database tersebut
 USE express_api;
-
--- 3. Buat tabel products
+-- Buat tabel products
 CREATE TABLE IF NOT EXISTS products (
   id         INT           NOT NULL AUTO_INCREMENT,
   name       VARCHAR(255)  NOT NULL,
@@ -20,8 +13,7 @@ CREATE TABLE IF NOT EXISTS products (
   created_at TIMESTAMP     NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-
--- 4. Insert data awal (opsional)
+-- Insert data awal (opsional)
 INSERT INTO products (name, category, price, stock) VALUES
   ('Laptop ASUS VivoBook',        'Elektronik', 8500000, 15),
   ('Mouse Logitech MX Master',    'Elektronik',  750000, 40),
